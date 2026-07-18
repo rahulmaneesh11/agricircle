@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "377790545746",
+    "project_id": "instagram-clone-main-c0a80",
+    "storage_bucket": "instagram-clone-main-c0a80.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:377790545746:android:ddc9147ead14ce7256848b",
+        "android_client_info": {
+          "package_name": "com.example.mini_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGYAbUNGcA2cAw8-ww-Nlk5hL3V4zKK3Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

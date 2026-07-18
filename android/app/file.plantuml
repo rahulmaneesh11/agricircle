@@ -1,0 +1,12 @@
+@startuml
+actor User 
+node jobManager
+node JobContributor
+node JobDatabase
+User-> jobManager: Request to contribute job
+jobManager->JobContributor: Send job details
+JobContributor->JobDatabase: Save job contribution
+JobDatabase->jobManager: Confirm job saved
+jobManager->User: Notify job contribution success
+
+@enduml
